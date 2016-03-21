@@ -18,7 +18,7 @@ Edison は内部に記憶領域があり、 Wifi 等の高速通信が可�
 | 型番  　 　| IOTLAB-001|
 | サイズ  　　| 32.0 x 35.5 x 7.0 mm|
 | 重量       |      3g|
-| センサー    |LSM9DS0 9DOF IMU for full-range motion sensor
+| センサー    |9軸センサ　LSM9DS0|
 ||測定レンジ|
 ||　加速度 ±2g/±4g/±6g/±8g/±16g |
 ||　ジャイロ ±245/±500/±2000dps |
