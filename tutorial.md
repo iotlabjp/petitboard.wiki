@@ -45,14 +45,18 @@ Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができ�
 正しく設定ができたら、同一ネットワーク内の PC から問題なく SSH 接続ができることを確認します。
 
 ```sh
-$ ssh root@[設定した名前].local
+ssh root@[設定した名前].local
 ```
-
-
 
 ## 2.2 mraa の設定
 
-Edison へ Wifi 接続で、root 権限の ssh 接続ができているとします。
+```sh
+echo "src mraa-upm http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/mraa-upm.conf
+opkg update
+opkg install mraa
+```
+
+https://github.com/intel-iot-devkit/mraa
 
 
 
