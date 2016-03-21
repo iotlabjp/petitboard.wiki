@@ -26,6 +26,7 @@ Edison は内部に記憶領域があり、 Wifi 等の高速通信が可�
 ||    TEMP -40 to +85°C |
 ||  -Interface|
 ||    I2C serial bus interface support standard and fast mode|
-| be         |          be |
-| left       |       right |
-| aligned    |     aligned |
+| GPIP        |          UART_2, I2C_6, PWMx4, SPI (level is 1.8V) |
+||5v, 3.3v, VSYS, GND|
+| 電源供給 |3.3v LiPo, 5V (battery charge and power supply)|
+|その他| Battery gage,|
