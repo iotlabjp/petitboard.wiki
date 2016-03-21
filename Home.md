@@ -1,9 +1,10 @@
 
 
+* [Petit Board について]
+(https://github.com/iotlabjp/petitboard/wiki/about)
 
-
-[チュートリアル]
+* [チュートリアル]
 (https://github.com/iotlabjp/petitboard/wiki/tutorial)
 
-[ドキュメント]
+* [ドキュメント]
 (https://github.com/iotlabjp/petitboard/wiki/documents)
