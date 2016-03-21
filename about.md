@@ -28,5 +28,5 @@ Edison は内部に記憶領域があり、 Wifi 等の高速通信が可�
 ||　I2C シリアルバス|
 | GPIO        |          UART_2, I2C_6, PWMx4, SPI (level is 1.8V) |
 ||5v, 3.3v, VSYS, GND|
-| 電源供給 |3.3V （5.0V外部給電 / 4.2VLi-Poバッテリー給電）|
+| 電源供給 |3.3V （5.0V外部給電 / 3.7VLi-Poバッテリー給電）|
 |その他| Battery gage,|
