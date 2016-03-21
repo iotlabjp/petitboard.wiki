@@ -7,10 +7,9 @@
 * 電源用USB基板  
 * ナット  
 
-
-
-
 ## 準備するもの
+Petit Board で開発をするためには、加えて下記が必要となります。
+
 ### Intel Edison モジュール
 
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
