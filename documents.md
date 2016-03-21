@@ -6,4 +6,8 @@
 
 <img src="http://iotlabjp.github.io/petitboard/images/base_block.png" width="320">
 
+[回路図（PDF）](https://github.com/iotlabjp/petitboard/blob/gh-pages/schematic.pdf)
+
+<img src="http://iotlabjp.github.io/petitboard/images/schematic.png" width="320">
+
 
