@@ -49,16 +49,19 @@ ssh root@[設定した名前].local
 ```
 
 ## 2.2 mraa の設定
-
+Petit Board を使って各種センサーの値を取得するには、mraa という Intel の提供しているライブラリを使って行います。SSH 接続で root 権限で Edison 本体へ接続している場合は、下記のコマンドでインストールが可能です。  
 ```sh
 echo "src mraa-upm http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/mraa-upm.conf
 opkg update
 opkg install mraa
 ```
 
+また、node.js の mraa ライブラリもインストールします。  
+```sh
+npm install mraa
+```
+
+参考URL：  
 https://github.com/intel-iot-devkit/mraa
-
-
-
 
 
