@@ -23,8 +23,8 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 
 ### リチウムイオンポリマー電池
 電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。例えば、下記のような製品があります。  
-[リチウムイオンポリマー電池400mAh]
-(https://www.switch-science.com/catalog/821/)
+
+[リチウムイオンポリマー電池400mAh](https://www.switch-science.com/catalog/821/)
 
 ## Edison の設定
 
