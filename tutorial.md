@@ -5,10 +5,13 @@
 
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
-* a
+* USB 接続可能な拡張基盤
 
-http://edison-lab.jp/edison-breakout/
-http://edison-lab.jp/edison-arduino/
+Edison の初期設定の際に必要となります。
+
+例：
+[Intel Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/)
+[Intel Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/)
 
 ## Edison の設定
 
