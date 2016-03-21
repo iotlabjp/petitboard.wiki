@@ -10,16 +10,16 @@
 ## 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
 
-### Intel Edison モジュール
+### Intel Edison 本体
 これがなければ始まらない。Intel Edison モジュール本体です。
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
 ### USB接続可能な Edison 用拡張基盤
 Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。例えば、下記のような製品があります。  
   
-[Intel® Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/)  
-[Intel® Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/)  
-[SparkFun Starter Pack for Intel® Edison](https://www.sparkfun.com/products/13276/)  
+[Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/) ※本体同梱  
+[Intel® Edison Breakout Board Kit](https://www.switch-science.com/catalog/1957/) ※本体同梱  
+[SparkFun Intel® Edison Block - Base](https://www.switch-science.com/catalog/1991/)  
 
 ### リチウムイオンポリマー電池
 電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。例えば、下記のような製品があります。  
