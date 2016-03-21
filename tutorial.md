@@ -39,9 +39,7 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができる事が必要になりますので、下記のガイドを参考に Edison の初期設定を行ってください。  
 [Getting Started ガイド](http://edison-lab.jp/gettingstarted/)
 
-ただし、
-[Intel Edisonのファームウェアアップデートが出来ないときの対策]
-(http://qiita.com/Cheap-Engineer/items/174b5a0de34db96943da)
-
+ただし、ファームウェア 2.1 Yocto 以降は、チュートリアルに従うと Edison へファイルの書き込みができないため、下記のページを参考にし Phone Flash Tool Lite を使って書き込みを行ってください。  
+[Intel Edisonのファームウェアアップデートが出来ないときの対策](http://qiita.com/Cheap-Engineer/items/174b5a0de34db96943da)
 
 
