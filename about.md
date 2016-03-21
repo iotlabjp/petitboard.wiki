@@ -14,12 +14,11 @@ Edison は内部に記憶領域があり、 Wifi 等の高速通信が可�
 ## 製品仕様
 
 | Left align | Right align | Center align |
-| This       |        This |     This     |
+|:-----------|------------:|:------------:|
+| サイズ  　　| 32.0 x 35.5 x 7.0 mm       This |     This     |
 | column     |      column |    column    |
 | will       |        will |     will     |
 | be         |          be |      be      |
 | left       |       right |    center    |
 | aligned    |     aligned |   aligned    |
-
-
 
