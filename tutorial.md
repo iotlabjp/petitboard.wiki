@@ -2,6 +2,7 @@
 
 ## 準備するもの
 * Intel Edison モジュール
+
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
 * a
