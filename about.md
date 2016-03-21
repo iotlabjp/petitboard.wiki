@@ -20,10 +20,10 @@ Edison は内部に記憶領域があり、 Wifi 等の高速通信が可�
 | 重量       |      3g|
 | センサー    |LSM9DS0 9DOF IMU for full-range motion sensor
 ||  -Range scale|
-||    ACCEL ± 2, 4, 6, 8 or 16g |
-||    GYRO ± 245, 500 2000°/s |
-||    MAG ±2,4,8,or12gauss |
-||    TEMP -40 to +85°C |
+||    加速度　測定レンジ ±2g/±4g/±6g/±8g/±16g |
+||    ジャイロ 測定レンジ ±245/±500/±2000dps |
+||    コンパス 測定レンジ ±2/±4/±8/±12ガウス |
+||    温度 測定レンジ -40 to +85°C |
 ||  -Interface|
 ||    I2C serial bus interface support standard and fast mode|
 | GPIO        |          UART_2, I2C_6, PWMx4, SPI (level is 1.8V) |
