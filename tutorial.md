@@ -7,6 +7,7 @@
 
 ### USB接続可能な Edison 用拡張基盤
 Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。例えば、下記のような製品があります。  
+  
 [Intel® Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/)  
 [Intel® Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/)  
 [SparkFun Starter Pack for Intel® Edison](https://www.sparkfun.com/products/13276/)  
