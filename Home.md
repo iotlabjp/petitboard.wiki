@@ -1,7 +1,6 @@
 Welcome to the petitboard wiki!
 
 
-# はじめに
+# 開発をはじめる前に
 
-
-# 
+# 開発環境の準備
