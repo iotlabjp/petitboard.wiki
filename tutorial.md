@@ -2,9 +2,14 @@
 
 ## 準備するもの
 * Intel Edison モジュール
-* 
+<img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
-## 
+* a
+
+http://edison-lab.jp/edison-breakout/
+http://edison-lab.jp/edison-arduino/
+
+## Edison の設定
 
 ## Getting Started ガイド
 http://edison-lab.jp/gettingstarted/
