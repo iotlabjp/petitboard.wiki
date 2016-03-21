@@ -22,7 +22,7 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 [SparkFun Intel® Edison Block - Base](https://www.switch-science.com/catalog/1991/)  
 
 ### リチウムイオン電池
-電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。
+電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。  
 製品例：  
 [リチウムイオンポリマー電池400mAh](https://www.switch-science.com/catalog/821/)
 
