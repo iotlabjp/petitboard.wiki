@@ -15,14 +15,22 @@ Petit Board で開発をするためには、加えて下記が必要となり�
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
 ### USB接続可能な Edison 用拡張基盤
-Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。例えば、下記のような製品があります。  
+Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。
+製品例：  
 [Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/) ※ Edison 本体同梱  
 [Intel® Edison Breakout Board Kit](https://www.switch-science.com/catalog/1957/) ※ Edison 本体同梱  
 [SparkFun Intel® Edison Block - Base](https://www.switch-science.com/catalog/1991/)  
 
-### リチウムイオンポリマー電池
-電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。例えば、下記のような製品があります。  
+### リチウムイオン電池
+電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。
+製品例：  
 [リチウムイオンポリマー電池400mAh](https://www.switch-science.com/catalog/821/)
+
+## リチウムイオン電池充電器
+上記のリチウムイオン電池の充電器です。  
+製品例：  
+[小型のリチウムイオン電池充電器(マイクロUSBタイプ)](https://www.switch-science.com/catalog/550/)
+
 
 ## Edison の設定
 
