@@ -2,7 +2,7 @@
 
 ## 同梱物の確認
 
-* Petit Board  
+* Petit Board 
 * 電源用USB基板
 * ナット  
 
