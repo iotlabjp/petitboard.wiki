@@ -32,13 +32,16 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 [小型のリチウムイオン電池充電器(マイクロUSBタイプ)](https://www.switch-science.com/catalog/550/)
 
 
+
+# 開発環境の準備
+
 ## Edison の設定
+Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができる事が必要になりますので、下記のガイドを参考に Edison の初期設定を行ってください。  
+[Getting Started ガイド](http://edison-lab.jp/gettingstarted/)
 
-## Getting Started ガイド
-http://edison-lab.jp/gettingstarted/
-
+ただし、
 [Intel Edisonのファームウェアアップデートが出来ないときの対策]
 (http://qiita.com/Cheap-Engineer/items/174b5a0de34db96943da)
 
 
-# 開発環境の準備
+
