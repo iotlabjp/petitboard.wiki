@@ -10,8 +10,10 @@
 Edison の初期設定の際に必要となります。
 
 例：
-[Intel Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/)
-[Intel Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/)
+
+[Intel® Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/) \
+[Intel® Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/) \
+[SparkFun Starter Pack for Intel® Edison](https://www.sparkfun.com/products/13276/) \
 
 ## Edison の設定
 
