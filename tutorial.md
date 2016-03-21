@@ -5,7 +5,7 @@
 
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
-### USB 接続可能な拡張基盤
+### USB接続可能な Edison 用拡張基盤
 Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。  
 例：  
 [Intel® Edison Kit for Arduino](http://edison-lab.jp/edison-breakout/)  
