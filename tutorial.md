@@ -21,6 +21,11 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 [Intel® Edison Breakout Board Kit](http://edison-lab.jp/edison-arduino/)  
 [SparkFun Starter Pack for Intel® Edison](https://www.sparkfun.com/products/13276/)  
 
+### リチウムイオンポリマー電池
+電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。例えば、下記のような製品があります。  
+[リチウムイオンポリマー電池400mAh]
+(https://www.switch-science.com/catalog/821/)
+
 ## Edison の設定
 
 ## Getting Started ガイド
