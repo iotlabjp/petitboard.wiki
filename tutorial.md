@@ -11,7 +11,7 @@
 Petit Board で開発をするためには、加えて下記が必要となります。
 
 ### Intel Edison モジュール
-
+これがなければ始まらない。Intel Edison モジュール本体です。
 <img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
 ### USB接続可能な Edison 用拡張基盤
