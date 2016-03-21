@@ -2,8 +2,8 @@
 
 
 
-チュートリアル
-https://github.com/iotlabjp/petitboard/wiki/tutorial
+[チュートリアル]
+(https://github.com/iotlabjp/petitboard/wiki/tutorial)
 
-ドキュメント
-https://github.com/iotlabjp/petitboard/wiki/documents
+[ドキュメント]
+(https://github.com/iotlabjp/petitboard/wiki/documents)
