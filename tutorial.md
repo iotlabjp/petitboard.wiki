@@ -42,6 +42,14 @@ Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができ�
 ただし、ファームウェア 2.1 Yocto 以降は、チュートリアルに従うと Edison へファイルの書き込みができないため、下記のページを参考にし Phone Flash Tool Lite を使ってファームウェアの書き込みを行ってください。  
 [Intel Edisonのファームウェアアップデートが出来ないときの対策](http://qiita.com/Cheap-Engineer/items/174b5a0de34db96943da)
 
+正しく設定ができたら、同一ネットワーク内の PC から問題なく SSH 接続ができることを確認します。
+
+```
+$ ssh root@[設定した名前].local
+```
+
+
+
 ## 2.2 mraa の設定
 
 Edison へ Wifi 接続で、root 権限の ssh 接続ができているとします。
