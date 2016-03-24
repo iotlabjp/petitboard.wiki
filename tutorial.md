@@ -28,11 +28,6 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 製品例：  
 [リチウムイオンポリマー電池400mAh](https://www.switch-science.com/catalog/821/)
 
-**リチウムイオン電池充電器**  
-上記のリチウムイオン電池の充電器です。  
-製品例：  
-[小型のリチウムイオン電池充電器(マイクロUSBタイプ)](https://www.switch-science.com/catalog/550/)
-
 # 2. 開発環境の準備
 
 ## 2.1 Edison の設定
