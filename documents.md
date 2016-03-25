@@ -39,5 +39,7 @@ CN3 ピン配置
 <img src="http://iotlabjp.github.io/petitboard/images/schematic.png" width="320">
 
 [9軸センサIC, LSM9DS0](http://www.st.com/web/jp/jp/catalog/sense_power/FM89/SC1448/PF258556)
+
 [充電IC, BQ24074](http://www.tij.co.jp/product/jp/BQ24074)
+
 [残量計IC, MAX17043](https://www.maximintegrated.com/jp/products/power/battery-management/MAX17043.html)
