@@ -1,8 +1,8 @@
 
 
-[外形及びコネクタ配置図（PDF）](https://github.com/iotlabjp/petitboard/blob/gh-pages/docs/base_block.pdf)
+[<img src="http://iotlabjp.github.io/petitboard/images/base_block.png" width="320"><br>外形及びコネクタ配置図（PDF）](https://github.com/iotlabjp/petitboard/blob/gh-pages/docs/drawing.pdf)
 
-<img src="http://iotlabjp.github.io/petitboard/images/base_block.png" width="320">
+
 
 TA1 ピン配置
 
@@ -34,9 +34,9 @@ CN3 ピン配置
 |TP5 |DC 5V in|TP6 |GND|
 |TP7 |VBUS out|TP8 |GND|
 
-[回路図（PDF）](https://github.com/iotlabjp/petitboard/blob/gh-pages/docs/schematic.pdf)
+[<img src="http://iotlabjp.github.io/petitboard/images/schematic.png" width="320"><br>回路図（PDF）](https://github.com/iotlabjp/petitboard/blob/gh-pages/docs/schematic.pdf)
 
-<img src="http://iotlabjp.github.io/petitboard/images/schematic.png" width="320">
+###外部リンク
 
 [9軸センサIC, LSM9DS0](http://www.st.com/web/jp/jp/catalog/sense_power/FM89/SC1448/PF258556)
 
