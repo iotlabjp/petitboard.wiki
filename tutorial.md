@@ -54,8 +54,6 @@ npm install mraa
 https://github.com/intel-iot-devkit/mraa
 
 # Petit Board の取り付け
-
-## 本体への接続
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial01.jpg" width="320">
 
