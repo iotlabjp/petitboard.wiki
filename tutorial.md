@@ -25,7 +25,7 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 # 2. 開発環境の準備
 
 ## 2.1 Edison の設定
-Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができる事が必要になりますので、下記のガイドを参考に Edison の初期設定を行ってください。  
+Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができる必要になりますので、下記のガイドを参考に Edison の初期設定を行ってください。  
 [Getting Started ガイド](http://edison-lab.jp/gettingstarted/)
 
 ただし、ファームウェア 2.1 Yocto 以降は、チュートリアルに従うと Edison へファイルの書き込みができないため、下記のページを参考にして、Phone Flash Tool Lite を使ってファームウェアの書き込みを行ってください。  
