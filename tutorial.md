@@ -53,4 +53,11 @@ npm install mraa
 参考URL：  
 https://github.com/intel-iot-devkit/mraa
 
+# Petit Board の取り付け
 
+## 本体への接続
+
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial.jpg" width="320">
+
+
+# 
