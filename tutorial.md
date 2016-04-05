@@ -1,20 +1,14 @@
 # 1. 開発をはじめる前に
 
 ## 同梱物の確認
-同梱物に下記が入っているかどうか確認します。
+まず、同梱物に下記が入っているかどうか確認します。
 
-* Petit Board
-* 電源用USB基板  
-* ジャンパーピン ２本
-* ピンヘッダー
+* Petit Board 本体
 * 取付用ナット  
+* 電源用USB基板
 
 ## 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
-
-**Intel Edison 本体**  
-これがなければ始まらない。Intel Edison モジュール本体です。
-<img src="http://edison-lab.jp/assets/v/edison/images/module_hero.jpg" width="320">
 
 **USB接続可能な Edison 用拡張基盤**  
 Petit Board は USB 接続をサポートしていないため、Edison の初期設定の際に必要となります。  
@@ -23,9 +17,9 @@ Petit Board は USB 接続をサポートしていないため、Edison の初�
 [Intel® Edison Breakout Board Kit](https://www.switch-science.com/catalog/1957/) ※ Edison 本体同梱  
 [SparkFun Intel® Edison Block - Base](https://www.switch-science.com/catalog/1991/)  
 
-**リチウムイオン電池**  
-電源として、電圧3.7V のリチウムイオンポリマー電池が必要です。  
-製品例：  
+**リチウムイオン電池（オプション）**  
+電源として、電圧3.7V のリチウムイオンポリマー電池があると便利です。  
+製品例：
 [リチウムイオンポリマー電池400mAh](https://www.switch-science.com/catalog/821/)
 
 # 2. 開発環境の準備
