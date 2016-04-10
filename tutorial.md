@@ -76,7 +76,7 @@ Petit Board を使うためには、USBからの給電が必要となります�
 
 ## 取り付け
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial01.jpg" width="320">
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-3.jpg" width="320">
 
 取り付けができたら、PC と USBコードと接続し、LEDが点灯することを確認します。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial3-4.jpg" width="320">
