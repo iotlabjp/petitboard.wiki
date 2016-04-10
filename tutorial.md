@@ -104,33 +104,18 @@ wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/Makefil
 wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/test.c
 ```
 
-
-
+ダウンロードができたら、make を実行してファイルをコンパイルし、 ジャイロセンサーの値が表示されることを確認します。
 ```sh
 make
 ./test
 ```
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial2-4.jpg" width="320">
 
 
+また、加速度と地磁気に関しても、197行目以降のコメントアウトする箇所を書き換え、再コンパイルして実行することで確認が可能です。
 
 ```c
-int main(void)
-{
-  init();
-  init_acc(ACCEL_SCALE_2G);
-  init_mag(MAG_SCALE_2GS);
-  init_gyro(GYRO_SCALE_245DPS);
-
-  for(int i = 0; i < 1000; i++) {
-    FTriplet ftriplet;
     //read_acc(ACCEL_SCALE_2G, &ftriplet);
     //read_mag(MAG_SCALE_2GS, &ftriplet);
     read_gyro(GYRO_SCALE_245DPS, &ftriplet);
-    float norm = sqrt(ftriplet.x * ftriplet.x + ftriplet.y * ftriplet.y + ftriplet.z * ftriplet.z);
-    printf("%+9.4f %+9.4f %+9.4f %+9.4f\n", ftriplet.x, ftriplet.y, ftriplet.z, norm);
-    usleep(1000 * 100);
-  }
-
-  return 0;
-}
 ```
