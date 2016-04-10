@@ -9,6 +9,8 @@
 * 取付用ナット  
 * 給電用USB基板
 
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial1-1.jpg" width="320">
+
 ## 1.2 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
 
