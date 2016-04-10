@@ -66,6 +66,7 @@ https://github.com/intel-iot-devkit/mraa
 ## USB 給電ボードの取り付け
 
 
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-1.jpg" width="320">
 
 
 ## 取り付け
