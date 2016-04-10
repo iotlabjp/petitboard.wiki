@@ -55,17 +55,17 @@ ssh root@[設定した名前].local
 
 ## USB 給電ボードの接続
 Petit Board を使うためには、USBからの給電が必要となります。そのため、付属の給電用基板と Petit Board を下記の図のように、半田付けをしてつなげます。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-1.jpg" width="320">
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial2-1.jpg" width="320">
 
 完成例  
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-2.jpg" width="320">
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial2-2.jpg" width="320">
 
 ## 取り付け
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-3.jpg" width="320">
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial2-3.jpg" width="320">
 
 取り付けができたら、PC と USBコードと接続し、LEDが点灯することを確認します。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-4.jpg" width="320">
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial2-4.jpg" width="320">
 
 
 # 3. Petit Board を使った開発
@@ -94,10 +94,41 @@ npm install mraa
 https://github.com/intel-iot-devkit/mraa
 
 ## 3.3 テストコードの実行
-
+テスト用のコードを実行し、9軸センサーが問題なくことを確認します。テスト用のディレクトリを作成し、テストコードをダウンロードします。
 ```sh
 mkdir test
 cd test
 wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/Makefile
 wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/test.c
+```
+
+
+
+```sh
+make
+./test
+```
+
+
+
+```c
+int main(void)
+{
+  init();
+  init_acc(ACCEL_SCALE_2G);
+  init_mag(MAG_SCALE_2GS);
+  init_gyro(GYRO_SCALE_245DPS);
+
+  for(int i = 0; i < 1000; i++) {
+    FTriplet ftriplet;
+    //read_acc(ACCEL_SCALE_2G, &ftriplet);
+    //read_mag(MAG_SCALE_2GS, &ftriplet);
+    read_gyro(GYRO_SCALE_245DPS, &ftriplet);
+    float norm = sqrt(ftriplet.x * ftriplet.x + ftriplet.y * ftriplet.y + ftriplet.z * ftriplet.z);
+    printf("%+9.4f %+9.4f %+9.4f %+9.4f\n", ftriplet.x, ftriplet.y, ftriplet.z, norm);
+    usleep(1000 * 100);
+  }
+
+  return 0;
+}
 ```
