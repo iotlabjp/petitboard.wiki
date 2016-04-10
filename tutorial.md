@@ -91,3 +91,11 @@ npm install mraa
 参考URL：  
 https://github.com/intel-iot-devkit/mraa
 
+## 3.3 テストコードの実行
+
+```sh
+mkdir test
+cd test
+wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/Makefile
+wget https://raw.githubusercontent.com/iotlabjp/petitboard/gh-pages/test/test.c
+```
