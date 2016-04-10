@@ -5,7 +5,7 @@
 
 * Petit Board 本体
 * 取付用ナット  
-* 電源用USB基板
+* 給電用USB基板
 
 ## 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
@@ -22,6 +22,9 @@ Petit Board は PC との USB 接続（デバイスモード）をサポート�
 **PC**  
 初期設定や開発に必要となります。Windows/Mac/Linux が利用可能です。詳しくは、下記のページを参照ください。  
 [Intel Edisonを手に入れたらやること](http://trac.switch-science.com/wiki/IntelEdisonStart)
+
+**はんだごて**  
+給電用USB基板と Petit Board を接続するために必要となります。
 
 **リチウムイオン電池（オプション）**  
 電源として、USB からの給電の他に、電圧3.7V のリチウムイオンポリマー電池があると便利です。  
@@ -59,6 +62,14 @@ npm install mraa
 https://github.com/intel-iot-devkit/mraa
 
 ## 2.3 Petit Board の取り付け
+
+## USB 給電ボードの取り付け
+
+
+
+
+
+
+## 取り付け
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial01.jpg" width="320">
-
