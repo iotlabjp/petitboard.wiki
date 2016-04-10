@@ -64,7 +64,7 @@ npm install mraa
 参考URL：  
 https://github.com/intel-iot-devkit/mraa
 
-## 3 Petit Board の取り付け
+# 3. Petit Board の取り付け
 
 ## USB 給電ボードの取り付け
 Petit Board を使うためには、USBからの給電が必要となります。そのため、付属の給電用基板と Petit Board を下記の図のように、半田付けをしてつなげます。
@@ -77,3 +77,6 @@ Petit Board を使うためには、USBからの給電が必要となります�
 ## 取り付け
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial01.jpg" width="320">
+
+取り付けができたら、PC と USBコードと接続し、LEDが点灯することを確認します。
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-4.jpg" width="320">
