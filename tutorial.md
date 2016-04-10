@@ -49,7 +49,34 @@ Petit Board で開発を行うためには、Wifi 経由で ssh 接続ができ�
 ssh root@[設定した名前].local
 ```
 
-## 2.2 mraa の設定
+# 2.2 Petit Board の取り付け
+
+## USB 給電ボードの接続
+Petit Board を使うためには、USBからの給電が必要となります。そのため、付属の給電用基板と Petit Board を下記の図のように、半田付けをしてつなげます。
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-1.jpg" width="320">
+
+完成例  
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-2.jpg" width="320">
+
+## 取り付け
+付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-3.jpg" width="320">
+
+取り付けができたら、PC と USBコードと接続し、LEDが点灯することを確認します。
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-4.jpg" width="320">
+
+
+# 3. Petit Board を使った開発
+
+## 3.1 ssh 接続の確認
+
+Edison は電源に接続すると起動しますので、電源を入れて2〜3分程度経ったら、2.1 と同じ要領で、Petit Bard へ接続した Edison へも SSH 接続を行い、問題なく接続ができることを確認します。
+
+```sh
+ssh root@[設定した名前].local
+```
+
+## 3.2 mraa の設定
 Petit Board を使って各種センサーの値を取得するには、mraa という Intel の提供しているライブラリを使います。SSH 接続で root 権限で Edison 本体へ接続できていれば、下記のコマンドを実行するだけでインストールが可能です。  
 ```sh
 echo "src mraa-upm http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/mraa-upm.conf
@@ -64,19 +91,3 @@ npm install mraa
 参考URL：  
 https://github.com/intel-iot-devkit/mraa
 
-# 3. Petit Board の取り付け
-
-## USB 給電ボードの取り付け
-Petit Board を使うためには、USBからの給電が必要となります。そのため、付属の給電用基板と Petit Board を下記の図のように、半田付けをしてつなげます。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-1.jpg" width="320">
-
-完成例  
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-2.jpg" width="320">
-
-
-## 取り付け
-付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-3.jpg" width="320">
-
-取り付けができたら、PC と USBコードと接続し、LEDが点灯することを確認します。
-<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-4.jpg" width="320">
