@@ -70,8 +70,8 @@ https://github.com/intel-iot-devkit/mraa
 Petit Board を使うためには、USBからの給電が必要となります。そのため、付属の給電用基板と Petit Board を下記の図のように、半田付けをしてつなげます。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial3-1.jpg" width="320">
 
-
-
+完成例  
+<img src="http://iotlabjp.github.io/petitboard/images/tutorial3-2.jpg" width="320">
 
 
 ## 取り付け
