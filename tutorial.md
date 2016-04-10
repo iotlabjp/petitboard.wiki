@@ -19,7 +19,7 @@ Petit Board は PC との USB 接続（デバイスモード）をサポート�
 **USBケーブル （USB A－micro-B）**
 初期設定の PC と Edison の接続や、Petito Board の給電に使います。
 
-** PC**
+** PC**  
 初期設定や開発に必要となります。Windows/Mac/Linux が利用可能です。詳しくは、下記のページを参照ください。  
 [Intel Edisonを手に入れたらやること](http://trac.switch-science.com/wiki/IntelEdisonStart)
 
