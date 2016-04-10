@@ -10,12 +10,11 @@
 ## 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
 
-**USB接続可能な Edison 用拡張基盤**  
-Petit Board は PCとのUSB 接続（デバイスモード）をサポートしていないため、Edison の初期設定に必要となります。  
+**Intel Edison 本体と USB接続可能な拡張基盤**  
+Petit Board は PC との USB 接続（デバイスモード）をサポートしていないため、Edison の初期設定に必要となります。  
 製品例：  
 [Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/) ※ Edison 本体同梱  
 [Intel® Edison Breakout Board Kit](https://www.switch-science.com/catalog/1957/) ※ Edison 本体同梱  
-[SparkFun Intel® Edison Block - Base](https://www.switch-science.com/catalog/1991/)  
 
 ** USBケーブル （USB A－micro-B）
 初期設定の PC と Edison の接続や、Petito Board の給電に使います。
