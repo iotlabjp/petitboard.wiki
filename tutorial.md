@@ -21,7 +21,8 @@ Petit Board は PCとのUSB 接続（デバイスモード）をサポートし�
 初期設定の PC と Edison の接続や、Petito Board の給電に使います。
 
 ** PC
-初期設定や開発に必要となります。
+初期設定や開発に必要となります。Windows/Mac/Linux が利用可能です。詳しくは、下記のページを参照ください。  
+[Intel Edisonを手に入れたらやること](http://trac.switch-science.com/wiki/IntelEdisonStart)
 
 **リチウムイオン電池（オプション）**  
 電源として、USB からの給電の他に、電圧3.7V のリチウムイオンポリマー電池があると便利です。  
@@ -61,5 +62,4 @@ https://github.com/intel-iot-devkit/mraa
 ## 2.3 Petit Board の取り付け
 付属のスペーサーとナットを使って、下記の写真の通り Edison を Petit Board へ固定します。
 <img src="http://iotlabjp.github.io/petitboard/images/tutorial01.jpg" width="320">
-
 
