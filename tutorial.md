@@ -10,11 +10,11 @@
 ## 1.2 準備するもの
 Petit Board で開発をするためには、加えて下記が必要となります。
 
-**PC**  
+### PC
 初期設定や開発に必要となります。Windows/Mac/Linux が利用可能です。詳しくは、下記のページを参照ください。  
 [Intel Edisonを手に入れたらやること](http://trac.switch-science.com/wiki/IntelEdisonStart)
 
-**Intel Edison 本体と USB接続可能な拡張基盤**  
+### Intel Edison 本体と USB接続可能な拡張基盤
 Petit Board は PC との USB 接続（デバイスモード）をサポートしていないため、Edison の初期設定に必要となります。  
 製品例：  
 [Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/)
