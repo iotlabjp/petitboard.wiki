@@ -21,7 +21,7 @@ Petit Board で開発をするためには、加えて下記が必要となり�
 ### Intel Edison 本体と USB接続可能な拡張基盤
 Petit Board は PC との USB 接続（デバイスモード）をサポートしていないため、Edison の初期設定に必要となります。  
 製品例：  
-[Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/)
+[Intel® Edison Kit for Arduino](https://www.switch-science.com/catalog/1958/), 
 [Intel® Edison Breakout Board Kit](https://www.switch-science.com/catalog/1957/)
 
 ### USBケーブル （USB A－micro-B）
