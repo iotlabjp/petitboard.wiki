@@ -6,5 +6,7 @@
 
 * [ドキュメント](https://github.com/iotlabjp/petitboard/wiki/documents)
 
-* [問い合わせ](https://github.com/iotlabjp/petitboard/issues)[^1]: Petit Board に関する問い合わせは issue への投稿をお願いしております。
+* [問い合わせ](https://github.com/iotlabjp/petitboard/issues)
+
+※ Petit Board に関する問い合わせは issue までお願いします。
 
