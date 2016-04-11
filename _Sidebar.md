@@ -5,3 +5,5 @@
 * [チュートリアル](https://github.com/iotlabjp/petitboard/wiki/tutorial)
 
 * [ドキュメント](https://github.com/iotlabjp/petitboard/wiki/documents)
+
+* [問い合わせ](https://github.com/iotlabjp/petitboard/issues)
