@@ -8,5 +8,5 @@
 
 * [問い合わせ](https://github.com/iotlabjp/petitboard/issues)
 
-※ Petit Board に関する問い合わせは issue までお願いします。
+※ Petit Board に関する問い合わせは、こちらの[FBページ](https://www.facebook.com/otonanokigyo/) よりメッセージをお送りください。
 
